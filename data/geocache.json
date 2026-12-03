@@ -15,5 +15,12 @@
   "lon": 12.257659,
   "nome": "Via Caduti",
   "tipo": "unclassified"
+ },
+ "via pascoli": {
+  "indirizzo": "Via Marino Pascoli, Mezzano, Ravenna, Emilia-Romagna, 48120, Italia",
+  "lat": 44.4611326,
+  "lon": 12.0878689,
+  "nome": "Via Marino Pascoli",
+  "tipo": "residential"
  }
 }

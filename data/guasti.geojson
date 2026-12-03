@@ -2,11 +2,42 @@
   "type": "FeatureCollection",
   "metadata": {
     "titolo": "Guasti alla rete idrica di Ravenna geolocalizzati dalle notizie",
-    "aggiornato": "2026-11-18",
+    "aggiornato": "2026-12-03",
     "geocoder": "Nominatim (OpenStreetMap) - Data © OpenStreetMap contributors, ODbL 1.0",
     "note": "Posizioni ricavate dal testo delle notizie: indicano la via o la località citata, non il punto esatto della rottura. Il campo 'precisione' indica il livello di dettaglio."
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.0878689,
+          44.4611326
+        ]
+      },
+      "properties": {
+        "id": "2026-12-02-via-pascoli",
+        "titolo": "Russi. Problemi alla rete idrica, guasto alla torre di via Pascoli: tecnici Hera al lavoro - Ravenna Notizie",
+        "data": "2026-12-02",
+        "localita": "Mezzano, Ravenna",
+        "indirizzo": "Via Marino Pascoli",
+        "precisione": "via",
+        "causa": null,
+        "materiale": null,
+        "utenze": null,
+        "impatto": "medio",
+        "stato": "da verificare",
+        "descrizione": "Russi. Problemi alla rete idrica, guasto alla torre di via Pascoli: tecnici Hera al lavoro Ravenna Notizie",
+        "origine": "auto",
+        "fonti": [
+          {
+            "titolo": "Russi. Problemi alla rete idrica, guasto alla torre di via Pascoli: tecnici Hera al lavoro - Ravenna Notizie (Ravenna Notizie)",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSnB4NEFDb0laQVVPNFoycVlsekRIaERsaENKeFdQOER2TTdTN3pNRzQ1RndmVy1Cdm5idGZRTGNCUzlDbVBLOUJqYlFlRTFyX2FsQVMyZTVUOGtDa1JTVFpkeV85WGR4bUc4bjhTTnM4TkZQZmxpM1N3SVBBSkFia3g0NmhrcUhzbTF0VkxzdDRHNGlhT3oycVAtOTR3OTR4ay11UWdtZl94Ym9NZThudHVueXh0X0puN1ctcmdna2FUUlUyZHBZOUw0NGwwd0VzUnc?oc=5"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {
