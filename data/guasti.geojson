@@ -2,11 +2,42 @@
   "type": "FeatureCollection",
   "metadata": {
     "titolo": "Guasti alla rete idrica di Ravenna geolocalizzati dalle notizie",
-    "aggiornato": "2026-12-03",
+    "aggiornato": "2026-12-05",
     "geocoder": "Nominatim (OpenStreetMap) - Data © OpenStreetMap contributors, ODbL 1.0",
     "note": "Posizioni ricavate dal testo delle notizie: indicano la via o la località citata, non il punto esatto della rottura. Il campo 'precisione' indica il livello di dettaglio."
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2642168,
+          44.4898861
+        ]
+      },
+      "properties": {
+        "id": "2026-12-04-via-baiona",
+        "titolo": "Crollo in via Baiona, emergenza acqua e gas. Due autobotti a Porto Corsini - Ravenna e Dintorni",
+        "data": "2026-12-04",
+        "localita": "Porto Corsini, Ravenna",
+        "indirizzo": "Via Baiona",
+        "precisione": "via",
+        "causa": null,
+        "materiale": null,
+        "utenze": null,
+        "impatto": "medio",
+        "stato": "da verificare",
+        "descrizione": "Crollo in via Baiona, emergenza acqua e gas. Due autobotti a Porto Corsini Ravenna e Dintorni",
+        "origine": "auto",
+        "fonti": [
+          {
+            "titolo": "Crollo in via Baiona, emergenza acqua e gas. Due autobotti a Porto Corsini - Ravenna e Dintorni (Ravenna e Dintorni)",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVmtlM0pOR0RwR0REbEY2OThOVGRUZWpUSGJCVmNvdnFzX09ickVkdkhCOXJXaXJHTlFaVVg3TTlQUnRzWWw0WnZMczNVVl9vcVpKY3hUMG1vZXRRTDdDZTFQX0gxMWpLMzc1ZlBlZkJSUUZkSmFsUUpXZl9xdUlGTkRyMm9tcHN6eXpmbk5sZmxzbHgwY1BvN1RoOXRWNUVNSkhmV0tGNzk0eHdMV0Q5SjR6TUtUU19MN01LNzh4UjZBdw?oc=5"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {

@@ -9,6 +9,13 @@
  },
  "via baccarini dove": null,
  "via baccarini residenti": null,
+ "via baiona, porto corsini": {
+  "indirizzo": "Via Baiona, Porto Corsini, Ravenna, Emilia-Romagna, 48023, Italia",
+  "lat": 44.4898861,
+  "lon": 12.2642168,
+  "nome": "Via Baiona",
+  "tipo": "secondary"
+ },
  "via caduti": {
   "indirizzo": "Via Caduti, Castiglione di Ravenna, Ravenna, Emilia-Romagna, Italia",
   "lat": 44.2591934,
