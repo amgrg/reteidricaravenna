@@ -2,11 +2,46 @@
   "type": "FeatureCollection",
   "metadata": {
     "titolo": "Guasti alla rete idrica di Ravenna geolocalizzati dalle notizie",
-    "aggiornato": "2026-12-05",
+    "aggiornato": "2026-12-07",
     "geocoder": "Nominatim (OpenStreetMap) - Data © OpenStreetMap contributors, ODbL 1.0",
     "note": "Posizioni ricavate dal testo delle notizie: indicano la via o la località citata, non il punto esatto della rottura. Il campo 'precisione' indica il livello di dettaglio."
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2769112,
+          44.4937638
+        ]
+      },
+      "properties": {
+        "id": "2026-12-06-porto-corsini",
+        "titolo": "Ponte crollato, Porto Corsini è in emergenza: \"Ancora senz’acqua\" - Il Resto del Carlino",
+        "data": "2026-12-06",
+        "localita": "Marina di Ravenna, Ravenna",
+        "indirizzo": "Porto Corsini",
+        "precisione": "localita",
+        "causa": null,
+        "materiale": null,
+        "utenze": null,
+        "impatto": "medio",
+        "stato": "da verificare",
+        "descrizione": "Ponte crollato, Porto Corsini è in emergenza: \"Ancora senz’acqua\" Il Resto del Carlino",
+        "origine": "auto",
+        "fonti": [
+          {
+            "titolo": "Ponte crollato, Porto Corsini è in emergenza: \"Ancora senz’acqua\" - Il Resto del Carlino (Il Resto del Carlino)",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSkZlMG16SWEwcTgyQi1pcV85N1pqRU84ZFZadVlxZGVlYVhDSnlyekNncVR0cS1pSGVFdW5rRm43XzJiZksxdjZFQWxTMlZEZTgwNXVvUmxaWnVYM05sb0lGSy00R0o1MHV6WUZHX213azY0Nzl1NGlaNG0xZElRMDUxT2wxaFpySVE?oc=5"
+          },
+          {
+            "titolo": "Dopo il crollo del ponte Porto Corsini è in emergenza | Ancora senz’acqua - Zazoom Social News (Zazoom Social News)",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1oSm9sZGxpWVpYcGo2T3AwYlBCUmg4dkxLNmRYNU00VE1oUDBHSnhveDVCRFFXYjB2ZVRMTHpsWmVXa2MxT3N1MzFyLV9ub0J2ZXpIM0ZTRXhOQS1jenA2UnlGWE5Iem56c1Z5X1R3Mmt0Q1ZYR0hVQWs5RTZkZEdBdmdGNFNTaDlwWU9URXk2c3pySUxSc1VVdE9SaFN1cG91TG1ZRGdNb3NoSkxOUTFhZw?oc=5"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {

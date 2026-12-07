@@ -1,4 +1,11 @@
 {
+ "porto corsini": {
+  "indirizzo": "Porto Corsini, Marina di Ravenna, Ravenna, Emilia-Romagna, 48023, Italia",
+  "lat": 44.4937638,
+  "lon": 12.2769112,
+  "nome": "Porto Corsini",
+  "tipo": "village"
+ },
  "strada ravennatoday": null,
  "via baccarini": {
   "indirizzo": "Via Alfredo Baccarini, San Rocco, Ravenna, Emilia-Romagna, 48121, Italia",
