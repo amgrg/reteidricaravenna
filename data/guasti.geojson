@@ -2,11 +2,42 @@
   "type": "FeatureCollection",
   "metadata": {
     "titolo": "Guasti alla rete idrica di Ravenna geolocalizzati dalle notizie",
-    "aggiornato": "2026-12-07",
+    "aggiornato": "2026-12-28",
     "geocoder": "Nominatim (OpenStreetMap) - Data © OpenStreetMap contributors, ODbL 1.0",
     "note": "Posizioni ricavate dal testo delle notizie: indicano la via o la località citata, non il punto esatto della rottura. Il campo 'precisione' indica il livello di dettaglio."
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.0855421,
+          44.466022
+        ]
+      },
+      "properties": {
+        "id": "2026-12-28-mezzano",
+        "titolo": "Il 30 dicembre lavori sulla rete idrica a Mezzano: il paese, Savarna, Sant'Alberto e Casal Borsetti senz'acqua per sette ore - Risveglio Duemila",
+        "data": "2026-12-28",
+        "localita": "Ravenna, Emilia-Romagna",
+        "indirizzo": "Mezzano",
+        "precisione": "localita",
+        "causa": null,
+        "materiale": null,
+        "utenze": null,
+        "impatto": "medio",
+        "stato": "da verificare",
+        "descrizione": "Il 30 dicembre lavori sulla rete idrica a Mezzano: il paese, Savarna, Sant'Alberto e Casal Borsetti senz'acqua per sette ore Risveglio Duemila",
+        "origine": "auto",
+        "fonti": [
+          {
+            "titolo": "Il 30 dicembre lavori sulla rete idrica a Mezzano: il paese, Savarna, Sant'Alberto e Casal Borsetti senz'acqua per sette ore - Risveglio Duemila (Risveglio Duemila)",
+            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRWhkdTNFRWk2RXJCMmI3TkljSTJvdDdlMjVkdXAzUWtjOGczMjlRZGxtV2cxMXd1ZjlTbzBmUHlBUFdLd1ZhXzFocndUTEZNakpqV3ZCbXllSkNpNkFLUlNtTXdVNUoydEdPVmt6VlZ5ajVjTGd4NnlOdGdqS1ZGZHRlYnoyUnJOa1c3dGZxYmJjS1B4M280bEQwbTd0YjZuS0xNRllCZU5hOHJScmJwOXdxRkVBOWt5SUIzR2cxbUlFYW1SYndEcnYtMC1ONzRiRWRiYzZvaExQaUoycXYwdUNEX29jSU55bDczeQ?oc=5"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "geometry": {

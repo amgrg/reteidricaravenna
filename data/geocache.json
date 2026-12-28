@@ -1,4 +1,11 @@
 {
+ "mezzano": {
+  "indirizzo": "Mezzano, Ravenna, Emilia-Romagna, 48120, Italia",
+  "lat": 44.466022,
+  "lon": 12.0855421,
+  "nome": "Mezzano",
+  "tipo": "village"
+ },
  "porto corsini": {
   "indirizzo": "Porto Corsini, Marina di Ravenna, Ravenna, Emilia-Romagna, 48023, Italia",
   "lat": 44.4937638,
